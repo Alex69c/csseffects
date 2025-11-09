@@ -1,0 +1,52 @@
+
+.catext{
+    font-size: 22px;
+}
+.catback{
+font-size: 24px;
+
+}
+img{
+    width: 350px;
+    height: 300px;
+    animation-duration: 2s;
+    animation-name: backFlip;
+    animation-delay: 3s;
+    animation-play-state: running;
+}
+
+@keyframes backFlip{
+0%{
+    transform:rotate(0deg);
+}
+
+100%{
+    transform:rotate(360deg);
+}
+}
+
+
+:link{
+    color: darkgreen;
+}
+
+:visited{
+color: red;
+}
+
+a:hover{
+    color: #FFA500;
+}
+
+button{
+    color: aqua;
+    background-color: rgb(145, 14, 40);
+padding: 12px 23px;
+}
+
+button:active{
+    transform: scale(1.2);
+    background-color: rgb(8, 8, 90);
+    color: rgb(161, 218, 17);
+}
+
